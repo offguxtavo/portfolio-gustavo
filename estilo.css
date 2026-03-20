@@ -1,0 +1,57 @@
+/* Configurações básicas da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilo das caixas de cada seção */
+section {
+    background-color: #ffffff;
+    max-width: 800px;
+    margin: 0 auto 20px auto; /* Centraliza a caixa e dá espaço embaixo */
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 8px; /* Deixa os cantos levemente arredondados */
+}
+
+/* Estilo dos títulos principais */
+h1 {
+    color: #004080; /* Um azul escuro básico */
+    border-bottom: 2px solid #004080;
+    padding-bottom: 5px;
+}
+
+/* Estilo básico do formulário */
+form {
+    display: flex;
+    flex-direction: column; /* Coloca um campo debaixo do outro */
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #6b0101;
+    border-radius: 4px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #0355a7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00264d; /* Escurece o botão quando passa o mouse */
+}
